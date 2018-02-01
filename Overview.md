@@ -1,4 +1,4 @@
-# Overview
+
 This project contains code to run various analyses focused on evaluating the interoperability of the [Open Biomedical Ontologies](http://obofoundry.org) (OBOs). Classification of all OBOs is attempted using OWL Reasoners on both an individual basis to gauge intra-ontology consistency as well as on a pairwise basis to gauge as a first step towards validating inter-ontology consistency. This project has been under active development since December of 2017.
 
 # Using this project
