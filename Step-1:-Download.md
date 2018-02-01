@@ -1,5 +1,7 @@
 The download script downloads all available Open Biomedical Ontology OWL files. Following download, all import statements are resolved for each ontology and a md5 checksum is computed on the resultant OWL file. This checksum will be used by the next script to determine if the downloaded file represents an update to the ontology. To run the download phase, execute the `./scripts/1_download_ontologies.sh` script. Run `./scripts/1_download_ontologies.sh -h` to see usage instructions.
 
+*Note: this script will start one download process per ontology.*
+
 ```bash
 ./scripts/1_download_ontologies.sh -d <work directory> \
                                    -m <maven> \
