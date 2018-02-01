@@ -1,7 +1,7 @@
-## The scripts in this project assume a Unix environment with a Bash shell.
+## The scripts in this project assume a Unix environment with a Bash shell
 
 Other requirements include the following:
-* jq https://stedolan.github.io/jq/
+* jq (https://stedolan.github.io/jq/)
 * java 1.8
 * apache maven
 * wget
