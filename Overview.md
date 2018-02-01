@@ -3,5 +3,5 @@ This project contains code to run various analyses focused on evaluating the int
 
 # Using this project
 The scripts in this project generate scripts to setup, download, and process the OBOs. Script parameters allow for easy adjustment depending on your processing environment as the generated scripts can easily be written for common job schedulers, e.g. Slurm, Torque, etc. 
-  * For a list of system requirements, please see [System Requirements]
+  * For a list of system requirements, please see [System Requirements](https://github.com/UCDenver-ccp/obo-ci/wiki/System-Requirements)
   * For details on how to run the OBO analysis, please see [OBO Interoperability Analysis Pipeline]
