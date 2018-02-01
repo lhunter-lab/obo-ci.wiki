@@ -8,8 +8,8 @@ Important notes about the scripts:
 Please ensure all system requirements have been installed before proceeding. See the [System Requirements](https://github.com/UCDenver-ccp/obo-ci/wiki/System-Requirements) page for details.
 
 ## Evaluation execution phases
-0. [Setup](https://github.com/UCDenver-ccp/obo-ci/wiki/Setup-script)
-1. [Download](https://github.com/UCDenver-ccp/obo-ci/wiki/Download-script)
+0. [Setup](https://github.com/UCDenver-ccp/obo-ci/wiki/Step-0:-Setup)
+1. [Download](https://github.com/UCDenver-ccp/obo-ci/wiki/Step-1:-Download)
 2. [Determining which OBOs to process](https://github.com/UCDenver-ccp/obo-ci/wiki/Step-2:-Catalog-updated-ontologies)
 3. [Classifying individual ontologies](https://github.com/UCDenver-ccp/obo-ci/wiki/Step-3:-Classify-individual-OBOs)
 4. [Classifying pairs of ontologies](https://github.com/UCDenver-ccp/obo-ci/wiki/Step-4:-Classifying-OBO-pairs)
