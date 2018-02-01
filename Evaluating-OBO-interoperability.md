@@ -9,7 +9,7 @@ Please ensure all system requirements have been installed before proceeding. See
 
 ## Evaluation execution phases
 1. [Setup](https://github.com/UCDenver-ccp/obo-ci/wiki/Setup-script)
-2. Download
+2. [Download](https://github.com/UCDenver-ccp/obo-ci/wiki/Download-script)
 3. Determining which OBOs to process
 4. Classifying individual ontologies
 5. Classifying pairs of ontologies
