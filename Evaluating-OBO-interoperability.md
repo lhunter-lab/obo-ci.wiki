@@ -7,6 +7,14 @@ Important notes about the scripts:
 ## System requirements
 Please ensure all system requirements have been installed before proceeding. See the [System Requirements](https://github.com/UCDenver-ccp/obo-ci/wiki/System-Requirements) page for details.
 
+## Evaluation execution phases
+1. Setup
+2. Download
+3. Determining which OBOs to process
+4. Classifying individual ontologies
+5. Classifying pairs of ontologies
+6. Cycle detection
+
 ## Setup
 The setup phase of this project involves obtaining a list of available Open Biomedical Ontologies, as well as installing some required Java libraries, and creating a skeleton directory structure. To run the setup phase, execute the `./scripts/0_setup.sh` script. Run `./scripts/0_setup.sh -h` to see usage instructions.
 
